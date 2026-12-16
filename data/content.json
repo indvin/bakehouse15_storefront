@@ -1,0 +1,284 @@
+{
+  "config": {
+    "whatsapp": "917032107057",
+    "brand": "Bake House 15",
+    "brandMain": "Bake House",
+    "brandSuffix": "15",
+    "currency": "₹",
+    "locale": "en-IN",
+    "customCakePrompt": "Hi Bake House 15! I would like to ask about a custom cake.",
+    "generalWhatsappPrompt": "Hi Bake House 15!",
+    "googlePhotosCakesUrl": "https://photos.google.com/",
+    "specialCakePrompt": "Hi Bake House 15! I would like to customize a special occasion cake."
+  },
+  "announcement": {
+    "text": "Baked to order in KVR Valley, Hyderabad · Order directly on WhatsApp"
+  },
+  "header": {
+    "nav": [
+      {
+        "label": "Menu",
+        "href": "#menuRoot"
+      },
+      {
+        "label": "Celebration cakes",
+        "href": "#special-occasions"
+      },
+      {
+        "label": "Our story",
+        "href": "#story"
+      },
+      {
+        "label": "Help & FAQ",
+        "href": "#faq"
+      }
+    ],
+    "searchPlaceholder": "Search cakes, pizzas, brownies...",
+    "orderBtnLabel": "Order"
+  },
+  "hero": {
+    "eyebrow": "Artisanal Home Bakery · KVR Valley",
+    "headline": "Cakes, pizzas & bakes, crafted to order.",
+    "lead": "Pick your favorites, choose a date, and send your order straight to us on WhatsApp. We confirm every detail personally before we preheat the oven.",
+    "primaryCta": {
+      "label": "Explore the Menu",
+      "href": "#menuRoot"
+    },
+    "secondaryCta": {
+      "label": "Ask for a Custom Cake"
+    },
+    "featuredBadge": "Freshly Baked",
+    "featuredCaption": "Signature Belgian Chocolate & Berry Layers"
+  },
+  "values": [
+    {
+      "icon": "oven",
+      "title": "Baked Fresh to Order",
+      "description": "Every bake is made specifically for your date—never sitting on a shelf."
+    },
+    {
+      "icon": "menu",
+      "title": "Sweet & Savory Menu",
+      "description": "Celebration cakes, artisan pizzas, milkshakes, jar cakes, and tea-time treats."
+    },
+    {
+      "icon": "whatsapp",
+      "title": "Effortless WhatsApp Order",
+      "description": "No accounts or checkout forms. Send your list and we reply to confirm."
+    }
+  ],
+  "sizes": [
+    {
+      "label": "½ kg",
+      "key": "half"
+    },
+    {
+      "label": "1 kg",
+      "key": "full"
+    }
+  ],
+  "sections": [
+    {
+      "key": "cakes",
+      "title": "Classic Cakes",
+      "jump": "Cakes",
+      "note": "½ kg & 1 kg · Prices in INR"
+    },
+    {
+      "key": "premium",
+      "title": "Premium Cakes",
+      "jump": "Premium",
+      "note": "½ kg & 1 kg · Rich signature flavors"
+    },
+    {
+      "key": "special-occasions",
+      "title": "Special Occasion & Custom Cakes",
+      "jump": "Special Cakes",
+      "note": "Birthday, Anniversary & Other Celebrations · Custom themes"
+    },
+    {
+      "key": "veg-pizzas",
+      "title": "Veg Pizzas",
+      "jump": "Veg Pizzas",
+      "note": "Hand-tossed & baked fresh"
+    },
+    {
+      "key": "non-veg-pizzas",
+      "title": "Non-Veg Pizzas",
+      "jump": "Non-Veg Pizzas",
+      "note": "Savory spiced toppings"
+    },
+    {
+      "key": "milkshakes",
+      "title": "Thick Milkshakes",
+      "jump": "Milkshakes",
+      "note": "Chilled & creamy"
+    },
+    {
+      "key": "tea-time",
+      "title": "Tea Time Bakes",
+      "jump": "Tea Time",
+      "note": "Perfect with evening chai"
+    },
+    {
+      "key": "jar-cakes",
+      "title": "Jar Cakes",
+      "jump": "Jar Cakes",
+      "note": "Single-serve layered indulgence"
+    },
+    {
+      "key": "donuts",
+      "title": "Donuts & Brownies",
+      "jump": "Donuts & Brownies",
+      "note": "Fudgy & glazed treats"
+    },
+    {
+      "key": "cupcakes",
+      "title": "Cupcakes",
+      "jump": "Cupcakes",
+      "note": "Soft frosted bites"
+    }
+  ],
+  "story": {
+    "eyebrow": "Our Story",
+    "headline": "A small home kitchen in KVR Valley.",
+    "paragraphs": [
+      "Bake House 15 is an artisanal home bakery in Hyderabad. We bake in small, focused batches so every single cake, pizza, and pastry gets genuine care.",
+      "Whether it is a milestone birthday, an anniversary, or a Sunday evening craving, tell us what you have in mind and we will bake it fresh for your table."
+    ],
+    "steps": [
+      {
+        "step": "01",
+        "title": "Choose",
+        "description": "Browse the menu and add your favorite bakes and sizes."
+      },
+      {
+        "step": "02",
+        "title": "Send",
+        "description": "Enter your name, delivery date, and address, then send via WhatsApp."
+      },
+      {
+        "step": "03",
+        "title": "Confirm",
+        "description": "We reply promptly to confirm availability, delivery, and payment."
+      },
+      {
+        "step": "04",
+        "title": "Enjoy",
+        "description": "Your order arrives fresh and ready for your celebration."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "headline": "Ordering & Help",
+    "items": [
+      {
+        "q": "How do I place an order?",
+        "a": "Add items to your order bag, fill in your name, delivery date, and address, then tap Send Order on WhatsApp. Your order opens as a formatted message ready to send, and we reply to confirm."
+      },
+      {
+        "q": "How much advance notice do you need?",
+        "a": "Custom celebration cakes need more notice than everyday bakes. Pick your preferred date in the order drawer and we will confirm feasibility right away on WhatsApp."
+      },
+      {
+        "q": "Which cake sizes do you offer?",
+        "a": "Classic and Premium cakes come in ½ kg and 1 kg sizes. Message us on WhatsApp if you need a larger tier or custom weight."
+      },
+      {
+        "q": "Can you write a custom message on the cake?",
+        "a": "Yes! Simply type the exact wording you want in the Note field inside your order drawer."
+      },
+      {
+        "q": "I have a food allergy. What should I do?",
+        "a": "Please mention any allergies or dietary preferences in the Note field. We will confirm what we can prepare safely before you pay."
+      },
+      {
+        "q": "Where do you deliver?",
+        "a": "We are located in KVR Valley, Hyderabad. Enter your delivery address in the order form and we will confirm delivery options and any fee for your area on WhatsApp."
+      }
+    ],
+    "moreHelp": "Can't find your answer? Send us a message and we will reply on WhatsApp.",
+    "moreHelpCta": "Message us on WhatsApp"
+  },
+  "drawer": {
+    "title": "Your Order",
+    "emptyTitle": "Your order bag is empty.",
+    "emptySubtitle": "Explore the menu and add fresh bakes to get started.",
+    "formHeading": "Delivery Details",
+    "nameLabel": "Your Name",
+    "namePlaceholder": "Enter your full name",
+    "nameError": "Please enter your name.",
+    "dateLabel": "Delivery Date",
+    "dateError": "Choose a delivery date from tomorrow onwards.",
+    "addrLabel": "Delivery Address",
+    "addrPlaceholder": "House/Flat no., street, area (or write 'Pickup')",
+    "addrError": "Enter your delivery address, or write 'Pickup'.",
+    "noteLabel": "Note (Optional)",
+    "notePlaceholder": "Cake message, allergies, preferred time slot...",
+    "totalLabel": "Items Total",
+    "deliveryNote": "Delivery charges, if any, are confirmed with you on WhatsApp before payment.",
+    "sendBtnLabel": "Send Order on WhatsApp",
+    "copyBtnLabel": "Copy Order Text",
+    "phoneLabel": "Phone Number",
+    "phonePlaceholder": "e.g. 98765 43210",
+    "phoneError": "Please enter a valid 10-digit phone number.",
+    "eggLabel": "Egg Preference",
+    "egglessOption": "Eggless",
+    "eggOption": "With Egg",
+    "eggError": "Please select Eggless or With Egg.",
+    "continueBtnLabel": "Continue to details",
+    "backBtnLabel": "Edit order",
+    "stepLabels": [
+      "Review your order",
+      "Your details"
+    ]
+  },
+  "footer": {
+    "tagline": "A small-batch artisanal home bakery in KVR Valley, Hyderabad.",
+    "shopLinks": [
+      {
+        "label": "Classic Cakes",
+        "href": "#cakes"
+      },
+      {
+        "label": "Premium Cakes",
+        "href": "#premium"
+      },
+      {
+        "label": "Artisan Pizzas",
+        "href": "#veg-pizzas"
+      },
+      {
+        "label": "Thick Milkshakes",
+        "href": "#milkshakes"
+      }
+    ],
+    "helpLinks": [
+      {
+        "label": "Ordering & FAQ",
+        "href": "#faq"
+      },
+      {
+        "label": "Our Story",
+        "href": "#story"
+      }
+    ],
+    "whatsappLinkLabel": "Message us on WhatsApp",
+    "copyright": "© 2026 Bake House 15. All rights reserved.",
+    "callLabel": "Call"
+  },
+  "specialOccasions": {
+    "eyebrow": "Celebrations & Custom Orders",
+    "headline": "Birthday, Anniversary & Special Occasion Cakes",
+    "lead": "Order a curated celebration cake or share your custom theme, weight, message, and Google Photos reference link directly on WhatsApp.",
+    "galleryBtnLabel": "View Cake Photos on Google Photos",
+    "customizeBtnLabel": "Customize Special Cake on WhatsApp",
+    "photoLinkLabel": "Google Photos Reference Link (Optional)",
+    "photoLinkPlaceholder": "Paste your Google Photos link (https://photos.google.com/...)"
+  },
+  "menuIntro": {
+    "title": "Our menu",
+    "lead": "Pick a size, add it to your order and send it to us on WhatsApp. We confirm every order before we bake."
+  }
+}

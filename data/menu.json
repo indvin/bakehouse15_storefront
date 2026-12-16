@@ -1,0 +1,648 @@
+[
+  {
+    "id": "vanilla",
+    "name": "Vanilla Cake",
+    "cat": "cakes",
+    "price": 600,
+    "half": 350,
+    "imageKey": "cake",
+    "colors": [
+      "#f6efe0",
+      "#efd9a8",
+      "#e9c46a"
+    ],
+    "tile": 1
+  },
+  {
+    "id": "pineapple",
+    "name": "Pineapple Cake",
+    "cat": "cakes",
+    "price": 700,
+    "half": 400,
+    "imageKey": "cake",
+    "colors": [
+      "#f6e7a8",
+      "#f2d57a",
+      "#e9a43a"
+    ],
+    "tile": 2
+  },
+  {
+    "id": "chocolate",
+    "name": "Chocolate Cake",
+    "cat": "cakes",
+    "price": 700,
+    "half": 450,
+    "imageKey": "cake",
+    "colors": [
+      "#4a2c24",
+      "#5b3526",
+      "#c9302c"
+    ],
+    "tile": 3
+  },
+  {
+    "id": "butterscotch",
+    "name": "Butterscotch Cake",
+    "cat": "cakes",
+    "price": 750,
+    "half": 450,
+    "imageKey": "cake",
+    "colors": [
+      "#d9a15b",
+      "#c0813c",
+      "#f3d28a"
+    ],
+    "tile": 4
+  },
+  {
+    "id": "black-forest",
+    "name": "Black Forest Cake",
+    "cat": "cakes",
+    "price": 750,
+    "half": 450,
+    "imageKey": "cake",
+    "colors": [
+      "#f4eee6",
+      "#4a2c24",
+      "#b3202a"
+    ],
+    "tile": 1
+  },
+  {
+    "id": "white-forest",
+    "name": "White Forest Cake",
+    "cat": "cakes",
+    "price": 750,
+    "half": 450,
+    "imageKey": "cake",
+    "colors": [
+      "#f8f4ec",
+      "#e9dcc2",
+      "#b3202a"
+    ],
+    "tile": 2
+  },
+  {
+    "id": "choco-vanilla",
+    "name": "Choco Vanilla Cake",
+    "cat": "cakes",
+    "price": 750,
+    "half": 450,
+    "imageKey": "cake",
+    "colors": [
+      "#4a2c24",
+      "#efd9a8",
+      "#e9c46a"
+    ],
+    "tile": 3
+  },
+  {
+    "id": "choc-oreo",
+    "name": "Chocolate Oreo Cake",
+    "cat": "cakes",
+    "price": 850,
+    "half": 500,
+    "imageKey": "cake",
+    "colors": [
+      "#f4eee6",
+      "#3b2a26",
+      "#2a2a2a"
+    ],
+    "tile": 4
+  },
+  {
+    "id": "strawberry",
+    "name": "Strawberry Cake",
+    "cat": "cakes",
+    "price": 850,
+    "half": 500,
+    "imageKey": "cake",
+    "colors": [
+      "#f4c6cf",
+      "#f0a6b4",
+      "#c9302c"
+    ],
+    "tile": 1
+  },
+  {
+    "id": "blueberry",
+    "name": "Blueberry Cake",
+    "cat": "cakes",
+    "price": 900,
+    "half": 550,
+    "imageKey": "cake",
+    "colors": [
+      "#c9c3e6",
+      "#8f86c9",
+      "#3d3a8a"
+    ],
+    "tile": 2
+  },
+  {
+    "id": "premium-nut-bubble",
+    "name": "Nut Bubble Cake",
+    "cat": "premium",
+    "price": 1000,
+    "half": 550,
+    "imageKey": "cake",
+    "colors": [
+      "#e8d9c3",
+      "#6b4332",
+      "#c9a45c"
+    ],
+    "tile": 1
+  },
+  {
+    "id": "premium-choc-truffle",
+    "name": "Chocolate Truffle Cake",
+    "cat": "premium",
+    "price": 1000,
+    "half": 550,
+    "imageKey": "cake",
+    "colors": [
+      "#3b2219",
+      "#5b3526",
+      "#e8d9c3"
+    ],
+    "tile": 2
+  },
+  {
+    "id": "premium-red-velvet",
+    "name": "Red Velvet Cake",
+    "cat": "premium",
+    "price": 1000,
+    "half": 550,
+    "imageKey": "cake",
+    "colors": [
+      "#f4eee6",
+      "#a3202e",
+      "#a3202e"
+    ],
+    "tile": 3
+  },
+  {
+    "id": "premium-choc-overload",
+    "name": "Chocolate Overload Cake",
+    "cat": "premium",
+    "price": 1000,
+    "half": 550,
+    "imageKey": "cake",
+    "colors": [
+      "#2b1812",
+      "#4a2c24",
+      "#e9c46a"
+    ],
+    "tile": 4
+  },
+  {
+    "id": "premium-nutella",
+    "name": "Nutella Cake",
+    "cat": "premium",
+    "price": 1100,
+    "half": 550,
+    "imageKey": "cake",
+    "colors": [
+      "#6b3f2a",
+      "#8a5a3c",
+      "#d9a15b"
+    ],
+    "tile": 1
+  },
+  {
+    "id": "premium-choc-mousse",
+    "name": "Chocolate Mousse Cake",
+    "cat": "premium",
+    "price": 1100,
+    "half": 550,
+    "imageKey": "cake",
+    "colors": [
+      "#5b3526",
+      "#7a4a3a",
+      "#f4eee6"
+    ],
+    "tile": 2
+  },
+  {
+    "id": "premium-almond-truffle",
+    "name": "Chocolate Almond Truffle Cake",
+    "cat": "premium",
+    "price": 1200,
+    "half": 600,
+    "imageKey": "cake",
+    "colors": [
+      "#3b2219",
+      "#5b3526",
+      "#c9a45c"
+    ],
+    "tile": 3
+  },
+  {
+    "id": "premium-lotus-biscoff",
+    "name": "Lotus Biscoff Cake",
+    "cat": "premium",
+    "price": 1200,
+    "half": 650,
+    "imageKey": "cake",
+    "colors": [
+      "#e0b673",
+      "#c8934f",
+      "#8a4b2a"
+    ],
+    "tile": 4
+  },
+  {
+    "id": "queen-margherita",
+    "name": "Queen Margherita Pizza",
+    "cat": "veg-pizzas",
+    "price": 350,
+    "desc": "Creamy mozzarella and cheddar paired with fresh tomatoes and basil",
+    "imageKey": "pizza",
+    "colors": [
+      "#d9a15b",
+      "#f0c75e",
+      "#c9302c"
+    ],
+    "tile": 1
+  },
+  {
+    "id": "american-corn",
+    "name": "American Corn Pizza",
+    "cat": "veg-pizzas",
+    "price": 300,
+    "desc": "Loaded with sweet corn and melted mozzarella",
+    "imageKey": "pizza",
+    "colors": [
+      "#d9a15b",
+      "#f0c75e",
+      "#f7e27a"
+    ],
+    "tile": 2
+  },
+  {
+    "id": "double-cheese",
+    "name": "Double Cheese Margherita",
+    "cat": "veg-pizzas",
+    "price": 400,
+    "desc": "A cheesy trio of mozzarella, feta, and cheddar with fresh tomato and basil",
+    "imageKey": "pizza",
+    "colors": [
+      "#d9a15b",
+      "#f6dd8a",
+      "#fff6e5"
+    ],
+    "tile": 3
+  },
+  {
+    "id": "feta-spinach",
+    "name": "Feta and Spinach Pizza",
+    "cat": "veg-pizzas",
+    "price": 350,
+    "desc": "Salty feta and spinach paired with creamy mozzarella.",
+    "imageKey": "pizza",
+    "colors": [
+      "#d9a15b",
+      "#f0d480",
+      "#3f7a3f"
+    ],
+    "tile": 4
+  },
+  {
+    "id": "farm-house",
+    "name": "Farm House",
+    "cat": "veg-pizzas",
+    "price": 350,
+    "desc": "A mix of veggies: corn, jalapeno, capsicum, onion and olives, with gooey mozzarella.",
+    "imageKey": "pizza",
+    "colors": [
+      "#d9a15b",
+      "#f0c75e",
+      "#4f8a3a"
+    ],
+    "tile": 1
+  },
+  {
+    "id": "feta-onion",
+    "name": "Feta and Caramelised Onion",
+    "cat": "veg-pizzas",
+    "price": 350,
+    "desc": "Creamy mozzarella, salty feta, and rich caramelised onion.",
+    "imageKey": "pizza",
+    "colors": [
+      "#d9a15b",
+      "#f0d480",
+      "#a2603a"
+    ],
+    "tile": 2
+  },
+  {
+    "id": "paneer-tikka",
+    "name": "Paneer Tikka Pizza",
+    "cat": "veg-pizzas",
+    "price": 350,
+    "desc": "Tandoori sauce base with tangy paneer, classic mozzarella, onion and capsicum.",
+    "imageKey": "pizza",
+    "colors": [
+      "#d9a15b",
+      "#e8a24a",
+      "#f4eee6"
+    ],
+    "tile": 3
+  },
+  {
+    "id": "chicken-pizza",
+    "name": "Chicken Pizza",
+    "cat": "non-veg-pizzas",
+    "price": 350,
+    "desc": "A savory blend of tender stir-fried chicken, onion, capsicum and corn.",
+    "imageKey": "pizza",
+    "colors": [
+      "#d9a15b",
+      "#f0c75e",
+      "#b9814a"
+    ],
+    "tile": 4
+  },
+  {
+    "id": "tandoori-chicken",
+    "name": "Tandoori Chicken Pizza",
+    "cat": "non-veg-pizzas",
+    "price": 400,
+    "desc": "Tandoori sauce base topped with juicy tandoori chicken, classic mozzarella, onion and capsicum.",
+    "imageKey": "pizza",
+    "colors": [
+      "#d9a15b",
+      "#e8943a",
+      "#8a3a1f"
+    ],
+    "tile": 1
+  },
+  {
+    "id": "banana-shake",
+    "name": "Banana Milkshake",
+    "cat": "milkshakes",
+    "price": 120,
+    "imageKey": "shake",
+    "colors": [
+      "#ffffff",
+      "#f3e3a0",
+      "#e45b5b"
+    ],
+    "tile": 2
+  },
+  {
+    "id": "mango-shake",
+    "name": "Mango Milkshake",
+    "cat": "milkshakes",
+    "price": 120,
+    "imageKey": "shake",
+    "colors": [
+      "#ffffff",
+      "#f2b134",
+      "#e45b5b"
+    ],
+    "tile": 3
+  },
+  {
+    "id": "strawberry-shake",
+    "name": "Strawberry Milkshake",
+    "cat": "milkshakes",
+    "price": 140,
+    "imageKey": "shake",
+    "colors": [
+      "#ffffff",
+      "#f4a3b6",
+      "#e45b5b"
+    ],
+    "tile": 4
+  },
+  {
+    "id": "chocolate-shake",
+    "name": "Chocolate Milkshake",
+    "cat": "milkshakes",
+    "price": 120,
+    "imageKey": "shake",
+    "colors": [
+      "#ffffff",
+      "#6b3f2a",
+      "#e45b5b"
+    ],
+    "tile": 1
+  },
+  {
+    "id": "oreo-shake",
+    "name": "Oreo Milkshake",
+    "cat": "milkshakes",
+    "price": 120,
+    "imageKey": "shake",
+    "colors": [
+      "#ffffff",
+      "#d8d2cc",
+      "#e45b5b"
+    ],
+    "tile": 2
+  },
+  {
+    "id": "rava-cake",
+    "name": "Rava Cake",
+    "cat": "tea-time",
+    "price": 150,
+    "imageKey": "slice",
+    "colors": [
+      "#e3b66d",
+      "#f0cf8c",
+      "#8a4b2a"
+    ],
+    "tile": 3
+  },
+  {
+    "id": "tea-brownie",
+    "name": "Brownie",
+    "cat": "tea-time",
+    "price": 40,
+    "imageKey": "brownie",
+    "colors": [
+      "#3b2219",
+      "#4e2f23",
+      "#e8d9c3"
+    ],
+    "tile": 4
+  },
+  {
+    "id": "butter-cookies",
+    "name": "Butter Cookies",
+    "cat": "tea-time",
+    "price": 40,
+    "imageKey": "cookie",
+    "colors": [
+      "#e0b673",
+      "#eccb91",
+      "#c99a4f"
+    ],
+    "tile": 1
+  },
+  {
+    "id": "kova-cake",
+    "name": "Kova/Mava Cake",
+    "cat": "tea-time",
+    "price": 150,
+    "imageKey": "slice",
+    "colors": [
+      "#c98f52",
+      "#dba868",
+      "#7a4a2a"
+    ],
+    "tile": 2
+  },
+  {
+    "id": "blueberry-jar",
+    "name": "Blueberry Jar Cake",
+    "cat": "jar-cakes",
+    "price": 120,
+    "imageKey": "jar",
+    "colors": [
+      "#f4eee6",
+      "#8f86c9",
+      "#efd9a8"
+    ],
+    "tile": 3
+  },
+  {
+    "id": "mango-jar",
+    "name": "Mango Jar Cake",
+    "cat": "jar-cakes",
+    "price": 100,
+    "imageKey": "jar",
+    "colors": [
+      "#f4eee6",
+      "#f2b134",
+      "#efd9a8"
+    ],
+    "tile": 4
+  },
+  {
+    "id": "chocolate-jar",
+    "name": "Chocolate Jar Cake",
+    "cat": "jar-cakes",
+    "price": 100,
+    "imageKey": "jar",
+    "colors": [
+      "#f4eee6",
+      "#5b3526",
+      "#3b2219"
+    ],
+    "tile": 1
+  },
+  {
+    "id": "brownie-1pc",
+    "name": "Brownie (1 pc)",
+    "cat": "donuts",
+    "price": 40,
+    "unit": "1 pc",
+    "imageKey": "brownie",
+    "colors": [
+      "#3b2219",
+      "#4e2f23",
+      "#e8d9c3"
+    ],
+    "tile": 2
+  },
+  {
+    "id": "choc-donut",
+    "name": "Chocolate Donut",
+    "cat": "donuts",
+    "price": 70,
+    "imageKey": "donut",
+    "colors": [
+      "#d9a15b",
+      "#4a2c24",
+      "#f4eee6"
+    ],
+    "tile": 3
+  },
+  {
+    "id": "berliner",
+    "name": "Berliner",
+    "cat": "donuts",
+    "price": 50,
+    "desc": "German jam doughnut",
+    "imageKey": "berliner",
+    "colors": [
+      "#e0b673",
+      "#fff6e5",
+      "#b3202a"
+    ],
+    "tile": 4
+  },
+  {
+    "id": "vanilla-cupcake",
+    "name": "Vanilla Cupcake",
+    "cat": "cupcakes",
+    "price": 35,
+    "imageKey": "cupcake",
+    "colors": [
+      "#f6efe0",
+      "#efd9a8",
+      "#c97b5b"
+    ],
+    "tile": 1
+  },
+  {
+    "id": "chocolate-cupcake",
+    "name": "Chocolate Cupcake",
+    "cat": "cupcakes",
+    "price": 35,
+    "imageKey": "cupcake",
+    "colors": [
+      "#5b3526",
+      "#4a2c24",
+      "#c97b5b"
+    ],
+    "tile": 2
+  },
+  {
+    "id": "special-birthday-cake",
+    "name": "Birthday Celebration Cake",
+    "cat": "special-occasions",
+    "price": 1150,
+    "half": 650,
+    "desc": "Custom sponge, cream, and theme styling for birthdays. Add cake text or photo link in order notes.",
+    "imageKey": "cake",
+    "colors": [
+      "#f4c6cf",
+      "#f0a6b4",
+      "#c9302c"
+    ],
+    "tile": 1
+  },
+  {
+    "id": "special-anniversary-cake",
+    "name": "Anniversary Tier / Heart Cake",
+    "cat": "special-occasions",
+    "price": 1250,
+    "half": 700,
+    "desc": "Romantic flavors with custom couple message, floral/gold accents, or photo reference.",
+    "imageKey": "cake",
+    "colors": [
+      "#f8f4ec",
+      "#e9dcc2",
+      "#b3202a"
+    ],
+    "tile": 2
+  },
+  {
+    "id": "special-occasion-custom",
+    "name": "Custom Occasion Cake",
+    "cat": "special-occasions",
+    "price": 1300,
+    "half": 750,
+    "desc": "Baby showers, milestones, farewells, and themed designs tailored to your Google Photos link.",
+    "imageKey": "cake",
+    "colors": [
+      "#c9c3e6",
+      "#8f86c9",
+      "#3d3a8a"
+    ],
+    "tile": 4
+  }
+]

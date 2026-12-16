@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bake House 15 | Home bakery in KVR Valley, Hyderabad</title>
+<meta name="description" content="Order cakes, pizzas, milkshakes and bakes from Bake House 15, a home bakery in KVR Valley, Hyderabad. Baked to order and confirmed on WhatsApp.">
+<meta name="theme-color" content="#fbf8f6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#151013" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%239b2c55'/%3E%3Ctext x='32' y='43' font-family='sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='white'%3E15%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="./fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./fonts/josefin-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./css/styles.css">
+<script>try{var t=localStorage.getItem("bh15-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#menuRoot">Skip to the menu</a>
+
+<div class="announce"><div class="wrap" id="announceText"></div></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap bar">
+    <a class="logo" id="brandLogo" href="#top" aria-label="Bake House 15, back to top">Bake House <em>15</em></a>
+    <nav class="main-nav" id="mainNav" aria-label="Main"></nav>
+
+    <div class="search" id="search" role="search">
+      <button class="icon-btn search-toggle" id="searchToggle" type="button" aria-label="Search the menu" aria-expanded="false"></button>
+      <div class="search-field" id="searchField">
+        <span class="s-ico" id="searchIcon" aria-hidden="true"></span>
+        <input id="searchInput" type="search" autocomplete="off" enterkeyhint="search" aria-label="Search the menu">
+        <button class="search-clear" id="searchClear" type="button" aria-label="Clear search" hidden></button>
+        <button class="search-cancel" id="searchCancel" type="button">Cancel</button>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button class="icon-btn theme-btn" id="themeToggle" type="button" data-theme-toggle aria-label="Switch colour theme"></button>
+      <button class="order-btn" id="openCart" type="button" aria-label="Open your order">
+        <span id="orderIcon" aria-hidden="true"></span>
+        <span class="lbl" id="orderBtnLabel">Order</span>
+        <span class="count" id="cartCount" hidden>0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="wrap hero" aria-labelledby="heroHeadline">
+    <div>
+      <p class="eyebrow" id="heroEyebrow"></p>
+      <h1 id="heroHeadline"></h1>
+      <p class="lead" id="heroLead"></p>
+      <div class="cta">
+        <a class="btn" id="heroPrimaryCta" href="#menuRoot"></a>
+        <a class="btn outline" id="customLink" href="#" target="_blank" rel="noopener"></a>
+      </div>
+    </div>
+    <div class="frame">
+      <div class="frame-in">
+        <div class="hero-art" id="heroArt" aria-hidden="true"></div>
+        <div class="hero-cap"><span id="heroCaption"></span><span class="pill" id="heroBadge"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><ul class="values" id="valuesList" aria-label="Why order from us"></ul></div>
+
+  <section class="wrap menu-layout" id="menuRoot" aria-labelledby="menuH">
+    <div class="menu-main">
+      <div class="menu-intro">
+        <h2 id="menuH"></h2>
+        <p id="menuLead"></p>
+      </div>
+
+      <div class="catbar">
+        <button class="cat-arrow" id="catPrev" type="button" aria-label="Scroll categories left" hidden></button>
+        <nav class="jump" id="jump" aria-label="Menu categories"></nav>
+        <button class="cat-arrow" id="catNext" type="button" aria-label="Scroll categories right" hidden></button>
+      </div>
+
+      <p class="search-info" id="searchInfo" role="status" hidden></p>
+
+      <div id="sections">
+        <div class="block"><div class="grid" aria-hidden="true"><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div></div></div>
+      </div>
+
+      <div class="empty-search" id="emptySearch" hidden>
+        <p>No matching bakes found.</p>
+        <p>Try chocolate, pizza, brownie or milkshake.</p>
+        <button class="btn outline" id="emptyClear" type="button">Clear search</button>
+      </div>
+    </div>
+
+    <aside class="cart" id="cart" aria-label="Your order">
+      <div class="cart-head">
+        <span class="grab" aria-hidden="true"></span>
+        <div>
+          <h2 id="cartTitle" tabindex="-1">Your order</h2>
+          <p class="cart-sub" id="cartSub" aria-live="polite"></p>
+        </div>
+        <button class="icon-btn cart-close" id="closeCart" type="button" aria-label="Close your order"></button>
+      </div>
+
+      <div class="progress" id="progress" aria-hidden="true" hidden><span class="on"></span><span id="progress2"></span></div>
+      <p class="step-label" id="stepLabel" hidden></p>
+
+      <div class="cart-body" id="cartBody">
+        <div id="stepBag">
+          <div id="lines"></div>
+          <div class="empty-cart" id="emptyCart">
+            <span id="emptyIcon" aria-hidden="true"></span>
+            <b id="emptyTitle"></b>
+            <span id="emptySub"></span>
+          </div>
+        </div>
+
+        <form class="form" id="form" novalidate autocomplete="on" hidden>
+          <h3 id="formHeading" tabindex="-1"></h3>
+          <div class="field" id="f-name">
+            <label for="name" id="lblName"></label>
+            <input id="name" name="name" type="text" autocomplete="name">
+            <p class="err" id="errName"></p>
+          </div>
+          <div class="field" id="f-phone">
+            <label for="phone" id="lblPhone"></label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel">
+            <p class="err" id="errPhone"></p>
+          </div>
+          <div class="field" id="f-egg">
+            <span class="lbl" id="lblEgg"></span>
+            <div class="choices" role="radiogroup" aria-labelledby="lblEgg">
+              <label class="choice"><input type="radio" name="egg" id="eggEggless" value="eggless"><span id="txtEggless"></span></label>
+              <label class="choice"><input type="radio" name="egg" id="eggEgg" value="egg"><span id="txtEgg"></span></label>
+            </div>
+            <p class="err" id="errEgg"></p>
+          </div>
+          <div class="field" id="f-date">
+            <label for="date" id="lblDate"></label>
+            <input id="date" name="date" type="date">
+            <p class="err" id="errDate"></p>
+          </div>
+          <div class="field" id="f-addr">
+            <label for="addr" id="lblAddr"></label>
+            <textarea id="addr" name="addr" autocomplete="street-address"></textarea>
+            <p class="err" id="errAddr"></p>
+          </div>
+          <div class="field" id="f-photo" hidden>
+            <label for="photoLink" id="lblPhoto"></label>
+            <input id="photoLink" name="photoLink" type="url" inputmode="url">
+          </div>
+          <div class="field" id="f-note">
+            <label for="note" id="lblNote"></label>
+            <textarea id="note" name="note"></textarea>
+          </div>
+        </form>
+      </div>
+
+      <div class="cart-foot" id="cartFoot" hidden>
+        <div class="total-row"><span id="totalLabel"></span><strong id="total"></strong></div>
+        <p class="foot-note" id="deliveryNote"></p>
+        <button class="btn full" id="continueBtn" type="button"></button>
+        <div class="detail-actions" id="detailActions" hidden>
+          <a class="btn wa full" id="send" href="#" target="_blank" rel="noopener"></a>
+          <div class="foot-split">
+            <button class="btn outline sm" id="backBtn" type="button"></button>
+            <button class="btn outline sm" id="copy" type="button"></button>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <div class="story-wrap">
+    <section class="wrap section" id="story" aria-labelledby="storyH">
+      <div class="story">
+        <div>
+          <p class="eyebrow" id="storyEyebrow"></p>
+          <h2 id="storyH"></h2>
+          <div class="copy" id="storyCopy"></div>
+        </div>
+        <ol class="steps" id="storySteps"></ol>
+      </div>
+    </section>
+  </div>
+
+  <section class="wrap section" id="faq" aria-labelledby="faqH" style="padding-top:0">
+    <div class="faq-grid">
+      <div class="faq-intro">
+        <p class="eyebrow" id="faqEyebrow"></p>
+        <h2 id="faqH"></h2>
+        <p id="faqMore"></p>
+        <a class="btn outline" id="faqWa" href="#" target="_blank" rel="noopener"></a>
+      </div>
+      <div id="faqList"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="f-cols">
+      <div>
+        <h4 class="f-brand" id="footBrand"></h4>
+        <p id="footTagline"></p>
+      </div>
+      <div>
+        <h4>Menu</h4>
+        <ul id="footShopLinks"></ul>
+      </div>
+      <div>
+        <h4>Help and contact</h4>
+        <ul id="footHelpLinks"></ul>
+      </div>
+    </div>
+    <div class="f-fine"><p id="footCopy"></p><button class="theme-foot" id="themeFoot" type="button" data-theme-toggle data-label></button></div>
+  </div>
+</footer>
+
+<button class="cartbar" id="cartBar" type="button" hidden>
+  <span class="l"><span id="barItems"></span><small id="barTotal"></small></span>
+  <span class="go">View order <span id="barArrow" aria-hidden="true"></span></span>
+</button>
+<div class="scrim" id="scrim" hidden></div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<noscript><div class="wrap load-error"><h2>This page needs JavaScript</h2><p>Please turn on JavaScript to see the menu and place an order.</p></div></noscript>
+
+<script src="./js/app.js" defer></script>
+</body>
+</html>

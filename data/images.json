@@ -1,0 +1,46 @@
+{
+  "shadow": "<ellipse cx=\"100\" cy=\"172\" rx=\"72\" ry=\"8\" fill=\"#000\" opacity=\".12\"/>",
+  "heroComposition": {
+    "main": {
+      "imageKey": "cake",
+      "colors": [
+        "#4a2c24",
+        "#5b3526",
+        "#c9302c"
+      ]
+    },
+    "topRight": {
+      "imageKey": "cake",
+      "colors": [
+        "#f4c6cf",
+        "#f0a6b4",
+        "#c9302c"
+      ]
+    },
+    "bottomLeft": {
+      "imageKey": "cake",
+      "colors": [
+        "#c9c3e6",
+        "#8f86c9",
+        "#3d3a8a"
+      ]
+    }
+  },
+  "customImages": {
+    "_comment": "Optional: map any product id (e.g. 'chocolate') to a real photo URL or data URI to override its SVG illustration.",
+    "vanilla": "images/cakeimage3.jpg"
+  },
+  "templates": {
+    "cake": "<svg viewBox=\"0 0 200 200\" aria-hidden=\"true\">{{shadow}}<rect x=\"36\" y=\"112\" width=\"128\" height=\"58\" rx=\"6\" fill=\"{{c1}}\"/><rect x=\"36\" y=\"104\" width=\"128\" height=\"14\" rx=\"6\" fill=\"{{c0}}\"/><rect x=\"56\" y=\"76\" width=\"88\" height=\"34\" rx=\"6\" fill=\"{{c1}}\"/><rect x=\"56\" y=\"70\" width=\"88\" height=\"11\" rx=\"5\" fill=\"{{c0}}\"/><circle cx=\"100\" cy=\"62\" r=\"8\" fill=\"{{c2}}\"/><circle cx=\"82\" cy=\"65\" r=\"5.5\" fill=\"{{c2}}\"/><circle cx=\"118\" cy=\"65\" r=\"5.5\" fill=\"{{c2}}\"/><path d=\"M100 54 q4 -10 12 -12\" stroke=\"#4a6b3a\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+    "cookie": "<svg viewBox=\"0 0 200 200\" aria-hidden=\"true\">{{shadow}}<circle cx=\"100\" cy=\"102\" r=\"64\" fill=\"{{c0}}\"/><circle cx=\"100\" cy=\"102\" r=\"56\" fill=\"{{c1}}\"/><ellipse cx=\"78\" cy=\"82\" rx=\"7\" ry=\"5\" fill=\"{{c2}}\" transform=\"rotate(38 78 82)\"/><ellipse cx=\"118\" cy=\"76\" rx=\"7\" ry=\"5\" fill=\"{{c2}}\" transform=\"rotate(38 118 76)\"/><ellipse cx=\"102\" cy=\"104\" rx=\"7\" ry=\"5\" fill=\"{{c2}}\" transform=\"rotate(22 102 104)\"/><ellipse cx=\"76\" cy=\"120\" rx=\"7\" ry=\"5\" fill=\"{{c2}}\" transform=\"rotate(36 76 120)\"/><ellipse cx=\"126\" cy=\"122\" rx=\"7\" ry=\"5\" fill=\"{{c2}}\" transform=\"rotate(6 126 122)\"/><ellipse cx=\"96\" cy=\"140\" rx=\"7\" ry=\"5\" fill=\"{{c2}}\" transform=\"rotate(16 96 140)\"/><ellipse cx=\"140\" cy=\"98\" rx=\"7\" ry=\"5\" fill=\"{{c2}}\" transform=\"rotate(20 140 98)\"/><ellipse cx=\"64\" cy=\"100\" rx=\"7\" ry=\"5\" fill=\"{{c2}}\" transform=\"rotate(24 64 100)\"/></svg>",
+    "pizza": "<svg viewBox=\"0 0 200 200\" aria-hidden=\"true\">{{shadow}}<circle cx=\"100\" cy=\"100\" r=\"68\" fill=\"{{c0}}\"/><circle cx=\"100\" cy=\"100\" r=\"58\" fill=\"{{c1}}\"/><circle cx=\"78\" cy=\"84\" r=\"8\" fill=\"{{c2}}\"/><circle cx=\"124\" cy=\"78\" r=\"6\" fill=\"{{c2}}\"/><circle cx=\"100\" cy=\"108\" r=\"8\" fill=\"{{c2}}\"/><circle cx=\"72\" cy=\"124\" r=\"6\" fill=\"{{c2}}\"/><circle cx=\"128\" cy=\"122\" r=\"8\" fill=\"{{c2}}\"/><circle cx=\"100\" cy=\"144\" r=\"6\" fill=\"{{c2}}\"/><circle cx=\"146\" cy=\"102\" r=\"8\" fill=\"{{c2}}\"/><g stroke=\"#000\" opacity=\".12\" stroke-width=\"2\"><path d=\"M100 42v116M42 100h116\"/></g></svg>",
+    "shake": "<svg viewBox=\"0 0 200 200\" aria-hidden=\"true\">{{shadow}}<path d=\"M82 58 L98 28 L108 33 L94 64z\" fill=\"{{c2}}\"/><path d=\"M58 66h84l-12 100H70z\" fill=\"{{c0}}\" opacity=\".55\"/><path d=\"M62 84h76l-9 82H71z\" fill=\"{{c1}}\"/><ellipse cx=\"100\" cy=\"66\" rx=\"42\" ry=\"8\" fill=\"{{c0}}\" opacity=\".7\"/><ellipse cx=\"100\" cy=\"84\" rx=\"38\" ry=\"8\" fill=\"{{c1}}\"/></svg>",
+    "jar": "<svg viewBox=\"0 0 200 200\" aria-hidden=\"true\">{{shadow}}<rect x=\"56\" y=\"84\" width=\"88\" height=\"82\" rx=\"12\" fill=\"{{c0}}\"/><rect x=\"56\" y=\"116\" width=\"88\" height=\"22\" fill=\"{{c1}}\"/><path d=\"M56 138h88v16a12 12 0 0 1 -12 12h-64a12 12 0 0 1 -12 -12z\" fill=\"{{c2}}\"/><circle cx=\"100\" cy=\"94\" r=\"8\" fill=\"{{c1}}\"/><rect x=\"52\" y=\"68\" width=\"96\" height=\"18\" rx=\"4\" fill=\"#b9b4aa\"/></svg>",
+    "donut": "<svg viewBox=\"0 0 200 200\" aria-hidden=\"true\">{{shadow}}<path fill-rule=\"evenodd\" fill=\"{{c0}}\" d=\"M36 100a64 64 0 1 0 128 0a64 64 0 1 0 -128 0zM86 100a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z\"/><path fill-rule=\"evenodd\" fill=\"{{c1}}\" d=\"M46 100a54 54 0 1 0 108 0a54 54 0 1 0 -108 0zM86 100a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z\"/><g stroke=\"{{c2}}\" stroke-width=\"4\" stroke-linecap=\"round\"><path d=\"M68 66l8 4M124 60l6 8M58 108l8 -3M138 120l8 3M98 146l5 8M72 132l7 5M130 84l8 -2\"/></g></svg>",
+    "berliner": "<svg viewBox=\"0 0 200 200\" aria-hidden=\"true\">{{shadow}}<ellipse cx=\"100\" cy=\"112\" rx=\"66\" ry=\"52\" fill=\"{{c0}}\"/><circle cx=\"70\" cy=\"92\" r=\"3.5\" fill=\"{{c1}}\"/><circle cx=\"96\" cy=\"76\" r=\"3.5\" fill=\"{{c1}}\"/><circle cx=\"126\" cy=\"84\" r=\"3.5\" fill=\"{{c1}}\"/><circle cx=\"146\" cy=\"106\" r=\"3.5\" fill=\"{{c1}}\"/><circle cx=\"120\" cy=\"128\" r=\"3.5\" fill=\"{{c1}}\"/><circle cx=\"90\" cy=\"134\" r=\"3.5\" fill=\"{{c1}}\"/><circle cx=\"66\" cy=\"116\" r=\"3.5\" fill=\"{{c1}}\"/><circle cx=\"104\" cy=\"106\" r=\"3.5\" fill=\"{{c1}}\"/><circle cx=\"132\" cy=\"100\" r=\"3.5\" fill=\"{{c1}}\"/><circle cx=\"84\" cy=\"108\" r=\"3.5\" fill=\"{{c1}}\"/><circle cx=\"100\" cy=\"88\" r=\"9\" fill=\"{{c2}}\"/></svg>",
+    "cupcake": "<svg viewBox=\"0 0 200 200\" aria-hidden=\"true\">{{shadow}}<path d=\"M60 112h80l-10 54H70z\" fill=\"{{c2}}\"/><ellipse cx=\"100\" cy=\"110\" rx=\"46\" ry=\"15\" fill=\"{{c1}}\"/><ellipse cx=\"100\" cy=\"92\" rx=\"34\" ry=\"14\" fill=\"{{c0}}\"/><ellipse cx=\"100\" cy=\"76\" rx=\"20\" ry=\"11\" fill=\"{{c1}}\"/><circle cx=\"100\" cy=\"62\" r=\"6\" fill=\"#c9302c\"/></svg>",
+    "slice": "<svg viewBox=\"0 0 200 200\" aria-hidden=\"true\">{{shadow}}<rect x=\"40\" y=\"92\" width=\"120\" height=\"68\" rx=\"12\" fill=\"{{c0}}\"/><rect x=\"40\" y=\"92\" width=\"120\" height=\"18\" rx=\"9\" fill=\"{{c1}}\"/><g fill=\"{{c2}}\"><circle cx=\"68\" cy=\"130\" r=\"4\"/><circle cx=\"96\" cy=\"140\" r=\"4\"/><circle cx=\"122\" cy=\"128\" r=\"4\"/><circle cx=\"142\" cy=\"142\" r=\"4\"/><circle cx=\"80\" cy=\"150\" r=\"3.5\"/></g></svg>",
+    "bread": "<svg viewBox=\"0 0 200 200\" aria-hidden=\"true\">{{shadow}}<rect x=\"30\" y=\"88\" width=\"140\" height=\"76\" rx=\"38\" fill=\"{{c0}}\"/><rect x=\"36\" y=\"92\" width=\"128\" height=\"62\" rx=\"31\" fill=\"{{c1}}\"/><g stroke=\"{{c2}}\" stroke-width=\"7\" stroke-linecap=\"round\"><path d=\"M70 104 l14 28\"/><path d=\"M98 102 l14 30\"/><path d=\"M126 104 l14 28\"/></g></svg>",
+    "brownie": "<svg viewBox=\"0 0 200 200\" aria-hidden=\"true\">{{shadow}}<rect x=\"44\" y=\"108\" width=\"112\" height=\"56\" rx=\"6\" fill=\"{{c0}}\"/><rect x=\"44\" y=\"108\" width=\"112\" height=\"14\" rx=\"6\" fill=\"{{c1}}\"/><rect x=\"56\" y=\"62\" width=\"88\" height=\"50\" rx=\"6\" fill=\"{{c1}}\"/><rect x=\"56\" y=\"62\" width=\"88\" height=\"12\" rx=\"6\" fill=\"{{c0}}\"/><g fill=\"{{c2}}\" opacity=\".9\"><circle cx=\"76\" cy=\"68\" r=\"3.5\"/><circle cx=\"100\" cy=\"66\" r=\"3.5\"/><circle cx=\"124\" cy=\"69\" r=\"3.5\"/><circle cx=\"88\" cy=\"140\" r=\"3\"/><circle cx=\"116\" cy=\"142\" r=\"3\"/></g></svg>"
+  }
+}
