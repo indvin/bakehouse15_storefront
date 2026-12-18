@@ -28,7 +28,7 @@
   },
   "customImages": {
     "_comment": "Optional: map any product id (e.g. 'chocolate') to a real photo URL or data URI to override its SVG illustration.",
-    "vanilla": "images/cakeimage3.jpg"
+    "vanilla": "images/cakeImage3.jpg"
   },
   "templates": {
     "cake": "<svg viewBox=\"0 0 200 200\" aria-hidden=\"true\">{{shadow}}<rect x=\"36\" y=\"112\" width=\"128\" height=\"58\" rx=\"6\" fill=\"{{c1}}\"/><rect x=\"36\" y=\"104\" width=\"128\" height=\"14\" rx=\"6\" fill=\"{{c0}}\"/><rect x=\"56\" y=\"76\" width=\"88\" height=\"34\" rx=\"6\" fill=\"{{c1}}\"/><rect x=\"56\" y=\"70\" width=\"88\" height=\"11\" rx=\"5\" fill=\"{{c0}}\"/><circle cx=\"100\" cy=\"62\" r=\"8\" fill=\"{{c2}}\"/><circle cx=\"82\" cy=\"65\" r=\"5.5\" fill=\"{{c2}}\"/><circle cx=\"118\" cy=\"65\" r=\"5.5\" fill=\"{{c2}}\"/><path d=\"M100 54 q4 -10 12 -12\" stroke=\"#4a6b3a\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
